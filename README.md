@@ -10,8 +10,8 @@ Modern multilingual AI-powered translation web application built using Streamlit
 
 <br>
 
-<a href="https://streamlit.io/">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<a href="https://ai-language-translator-x01.streamlit.app/">
+  <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=streamlit&logoColor=white" />
 </a>
 
 </div>
